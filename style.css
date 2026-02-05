@@ -1,0 +1,24 @@
+nav{
+    background-color: black;
+    text-align: center;
+    text-decoration: none;
+    font-size: 30px;
+    border-bottom: 5px solid #ff9800;
+    height: 70px;
+}
+.menu{
+    color: #ff9800;
+    text-decoration: none;
+    font-family: monospace;
+}
+body{
+    background-color: black;
+    color: #ff9800;
+}
+main{
+    background-image: url(background.png);
+    background-size: cover;
+    height: 500px;
+    text-align: center;
+    font-size: 50px;
+}
